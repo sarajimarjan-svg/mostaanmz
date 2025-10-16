@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mostaan — پروفایل</title>
+  <meta name="theme-color" content="#1b0b2a" />
+  <style>
+    :root{
+      --bg1: #0f0713;
+      --bg2: #1b0b2a;
+      --card: rgba(255,255,255,0.03);
+      --accent1: #8b5cf6; /* بنفش روشن */
+      --accent2: #5b21b6; /* بنفش تیره */
+      --glass: rgba(255,255,255,0.04);
+      --text: #e6e6e9;
+      --muted: #bdb7c9;
+      --btn-hover: rgba(139,92,246,0.12);
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      font-family: "Vazirmatn", "Helvetica Neue", Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(139,92,246,0.06), transparent),
+                  linear-gradient(180deg,var(--bg1),var(--bg2));
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .wrap{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+    }
+
+    .card{
+      width:100%;
+      max-width:420px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:18px;
+      padding:28px;
+      box-shadow: 0 8px 30px rgba(11,7,16,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+      text-align:center;
+      border: 1px solid rgba(255,255,255,0.03);
+      backdrop-filter: blur(6px) saturate(120%);
+    }
+
+    .brand {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      margin-bottom:8px;
+    }
+
+    .logo{
+      width:56px;
+      height:56px;
+      border-radius:12px;
+      display:inline-grid;
+      place-items:center;
+      background: conic-gradient(from 180deg at 50% 50%, var(--accent1), var(--accent2));
+      box-shadow: 0 6px 18px rgba(91,33,182,0.18);
+      color:white;
+      font-weight:700;
+      font-size:20px;
+    }
+
+    h1{
+      margin:0;
+      font-size:1.2rem;
+      letter-spacing:0.2px;
+    }
+
+    p.lead{
+      margin:6px 0 18px 0;
+      color:var(--muted);
+      font-size:0.95rem;
+    }
+
+    .links{
+      display:flex;
+      gap:14px;
+      justify-content:center;
+      flex-wrap:wrap;
+      margin-top:6px;
+    }
+
+    .social-btn{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      padding:12px 16px;
+      min-width:170px;
+      border-radius:12px;
+      text-decoration:none;
+      color:var(--text);
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.04);
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+      box-shadow: 0 6px 18px rgba(11,7,16,0.35);
+      font-weight:600;
+    }
+
+    .social-btn:active{ transform: translateY(1px); }
+    .social-btn:hover{
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(91,33,182,0.18);
+      background: linear-gradient(90deg, rgba(139,92,246,0.08), rgba(91,33,182,0.04));
+    }
+
+    .icon-wrap{
+      width:40px;
+      height:40px;
+      border-radius:10px;
+      display:inline-grid;
+      place-items:center;
+      background: rgba(0,0,0,0.25);
+      border:1px solid rgba(255,255,255,0.03);
+      transition: background .18s ease, transform .18s ease;
+    }
+
+    .social-btn:hover .icon-wrap{
+      background: var(--btn-hover);
+      transform: scale(1.05);
+    }
+
+    .social-name{
+      text-align:left;
+      flex:1;
+      font-size:0.98rem;
+    }
+
+    .small{
+      font-size:0.82rem;
+      color:var(--muted);
+      margin-top:12px;
+    }
+
+    /* responsive */
+    @media (max-width:420px){
+      .social-btn{ min-width:140px; padding:10px 12px; gap:8px; }
+      .logo{ width:48px; height:48px; font-size:18px; border-radius:10px;}
+
+> Mostaan:
+}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="card" role="main" aria-labelledby="profile-name">
+      <div class="brand" aria-hidden="false">
+        <div class="logo" title="Mostaan">M</div>
+        <div style="text-align:right;">
+          <h1 id="profile-name">Mostaan</h1>
+          <div class="lead">صفحه‌ی رسمی من</div>
+        </div>
+      </div>
+
+      <div class="links" role="navigation" aria-label="شبکه‌های اجتماعی">
+        <!-- Instagram -->
+        <a class="social-btn" href="https://instagram.com/mostaan.m.z" target="_blank" rel="noopener noreferrer" aria-label="اینستاگرام Mostaan">
+          <span class="icon-wrap" aria-hidden="true">
+            <!-- Instagram SVG -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" stroke="white" stroke-opacity="0.15" fill="none"/>
+              <path d="M7.75 2H16.25C20.0228 2 22 3.97716 22 7.75V16.25C22 20.0228 20.0228 22 16.25 22H7.75C3.97716 22 2 20.0228 2 16.25V7.75C2 3.97716 3.97716 2 7.75 2Z" fill="none"/>
+              <path d="M12 7.2C9.53979 7.2 7.6 9.13979 7.6 11.6C7.6 14.0602 9.53979 16 12 16C14.4602 16 16.4 14.0602 16.4 11.6C16.4 9.13979 14.4602 7.2 12 7.2Z" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M17.8 6.2H17.81" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="social-name">اینستاگرام</span>
+          <span style="opacity:.9;color:var(--muted);font-size:.86rem">@mostaan.m.z</span>
+        </a>
+
+        <!-- Telegram -->
+        <a class="social-btn" href="https://t.me/Mostaan_mz" target="_blank" rel="noopener noreferrer" aria-label="تلگرام Mostaan">
+          <span class="icon-wrap" aria-hidden="true">
+            <!-- Telegram SVG -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M21 3L3 11.5L10 14L13 21L14.5 14L21 3Z" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="social-name">تلگرام</span>
+          <span style="opacity:.9;color:var(--muted);font-size:.86rem">@Mostaan_mz</span>
+        </a>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
